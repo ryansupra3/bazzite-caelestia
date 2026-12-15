@@ -3,6 +3,12 @@ description: Bazzite KDE with an additional Hyprland session
 base-image: ghcr.io/ublue-os/bazzite-nvidia-open
 image-version: stable
 modules:
+- type: dnf
+    replace:
+      - from-repo: updates-archive
+        packages:
+          - old: terra-xorg-x11-server-Xwayland
+            new: xorg-x11-server-Xwayland
   - type: dnf
     repos:
       copr:
