@@ -1,5 +1,5 @@
 name: bazzite-caelestia
-description: Bazzite KDE with an additional Hyprland session
+description: Bazzite KDE with Hyprland and Caelestia
 base-image: ghcr.io/ublue-os/bazzite-nvidia-open
 image-version: stable
 modules:
@@ -13,6 +13,11 @@ modules:
     repos:
       copr:
         - lionheartp/Hyprland
+        - errornointernet/quickshell
+        - celestelove/libcava
+        - celestelove/app2unit
+        - brycensranch/gpu-screen-recorder-git
+        - celestelove/caelestia
       cleanup: true
     install:
       packages:
@@ -24,4 +29,11 @@ modules:
         - waybar
         - wofi
         - kitty
+        - quickshell-git
+        - libcava-devel
+        - app2unit
+        - gpu-screen-recorder-ui
+        - caelestia-shell
+        - caelestia-cli
+        - qtengine
   - type: signing
