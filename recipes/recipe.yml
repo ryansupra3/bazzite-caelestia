@@ -1,6 +1,21 @@
 name: bazzite-caelestia
-description: Bazzite KDE base for a Hyprland and Caelestia setup
+description: Bazzite KDE with an additional Hyprland session
 base-image: ghcr.io/ublue-os/bazzite-nvidia-open
 image-version: stable
 modules:
+  - type: dnf
+    repos:
+      copr:
+        - lionheartp/Hyprland
+      cleanup: true
+    install:
+      packages:
+        - hyprland
+        - xdg-desktop-portal-hyprland
+        - hypridle
+        - hyprlock
+        - hyprpaper
+        - waybar
+        - wofi
+        - kitty
   - type: signing
